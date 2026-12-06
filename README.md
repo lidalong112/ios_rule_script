@@ -31,6 +31,7 @@
 | [百度超级搜索](https://github.com/lidalong112/ios_rule_script/tree/master/script/baidu-search) | Safari 默认引擎设为百度时，地址栏输入 gg / gh 等 13 个命令直达 Google、GitHub、Bing、知乎、B 站等站点 | [安装](https://raw.githubusercontent.com/lidalong112/ios_rule_script/master/script/baidu-search/BaiduSearch.sgmodule) |
 | [Telegram 跳转 Turrit](https://github.com/lidalong112/ios_rule_script/tree/master/script/redirect2turrit) | 把 t.me / telegram.me 链接 307 跳转到 Turrit 打开，覆盖帖子、私有频道、邀请、代理等 15 种链接形态 | [安装](https://raw.githubusercontent.com/lidalong112/ios_rule_script/master/script/redirect2turrit/Redirect2Turrit.sgmodule) |
 | [银行直连](https://github.com/lidalong112/ios_rule_script/tree/master/script/bank-bypass) | 30 条银行 / 银联域名直连规则，让银行 App 跳过代理（含德州银行、德州农商银行、建行生活） | [安装](https://raw.githubusercontent.com/lidalong112/ios_rule_script/master/script/bank-bypass/BankBypass.sgmodule) |
+| [WeatherKit 天气增强（镜像）](https://github.com/lidalong112/ios_rule_script/tree/master/script/weather-kit) | iRingo（VirgilClyne 等）出品，本仓库仅镜像：解锁自带天气全部功能，可用彩云 / 和风等数据源替换空气质量、下一小时降水、天气预警数据（需自备 Token） | [安装](https://raw.githubusercontent.com/lidalong112/ios_rule_script/master/script/weather-kit/iRingo.WeatherKit.sgmodule) |
 
 ## 上游规则库
 
